@@ -33,14 +33,32 @@
 
     <!-- TILE 1: Hero / Identity (spans 2 cols) -->
     <article class="tile tile--hero fade-in" id="hero-tile">
-      <div class="hero-badge">Academician &amp; Published Author</div>
-      <h1 class="hero-name">Akansha<br /><em>Misra</em></h1>
-      <p class="hero-tagline">Assistant Professor · Researcher · Author</p>
-      <p class="hero-desc">
-        Shaping minds at Haridwar University, publishing groundbreaking work on
-        management and finance, and presenting at international conferences.
-      </p>
-      <a href="#contact" class="btn-primary">Get in Touch</a>
+      <!-- Profile photo -->
+      <div class="hero-photo-wrap">
+        <img src="images/photo.jpeg" alt="Akansha Misra" class="hero-photo" />
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-badge">Academician &amp; Published Author</div>
+        <h1 class="hero-name">Akansha<br /><em>Misra</em></h1>
+        <p class="hero-tagline">Assistant Professor · Researcher · Author</p>
+        <p class="hero-desc">
+          Shaping minds at Haridwar University, publishing groundbreaking work on
+          management and finance, and presenting at international conferences.
+        </p>
+
+        <!-- Contact chips -->
+        <div class="hero-chips">
+          <a href="mailto:Shampamishra19@gmail.com" class="hero-chip" id="hero-email">
+            <span aria-hidden="true">✉</span> Shampamishra19@gmail.com
+          </a>
+          <a href="tel:+918532868761" class="hero-chip" id="hero-phone">
+            <span aria-hidden="true">📞</span> +91 85328 68761
+          </a>
+        </div>
+
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+      </div>
 
       <!-- Decorative shape -->
       <div class="hero-accent" aria-hidden="true"></div>
@@ -250,20 +268,26 @@
     <article class="tile tile--stats fade-in">
       <ul class="stats-list">
         <li class="stat-item">
-          <span class="stat-number" data-target="6">0</span>
-          <span class="stat-unit">+</span>
+          <div class="stat-value">
+            <span class="stat-number" data-target="6">0</span>
+            <span class="stat-unit">+</span>
+          </div>
           <span class="stat-label">Years Teaching</span>
         </li>
         <li class="stat-divider" aria-hidden="true"></li>
         <li class="stat-item">
-          <span class="stat-number" data-target="3">0</span>
-          <span class="stat-unit"></span>
+          <div class="stat-value">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-unit"></span>
+          </div>
           <span class="stat-label">Books Published</span>
         </li>
         <li class="stat-divider" aria-hidden="true"></li>
         <li class="stat-item">
-          <span class="stat-number" data-target="2">0</span>
-          <span class="stat-unit"></span>
+          <div class="stat-value">
+            <span class="stat-number" data-target="2">0</span>
+            <span class="stat-unit"></span>
+          </div>
           <span class="stat-label">Research Papers</span>
         </li>
       </ul>
@@ -279,7 +303,7 @@
         Open to academic collaborations, research partnerships, and speaking engagements.
       </p>
       <div class="contact-links">
-        <a href="mailto:akansha.misra@example.com" class="contact-card" id="contact-email">
+        <a href="https://mail.google.com/mail/?view=cm&to=Shampamishra19@gmail.com" target="_blank" rel="noopener" class="contact-card" id="contact-email" aria-label="Send Email">
           <span class="contact-card-icon">✉</span>
           <span>Email</span>
         </a>
@@ -297,7 +321,7 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>© 2025 Akansha Misra · Built with passion for academia</p>
+    <p>Thanks for connecting with me</p>
   </footer>
 
   <script src="script.js"></script>
